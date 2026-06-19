@@ -1,0 +1,73 @@
+# Sports Radar Ltd - Environment Configuration Template
+# Copy this content to a .env file on your HostGator server
+
+# ===========================================
+# SERVER CONFIGURATION
+# ===========================================
+NODE_ENV=production
+PORT=3000
+BASE_URL=https://www.sportsradarltd.com
+
+# ===========================================
+# DATABASE CONFIGURATION
+# ===========================================
+# MySQL/TiDB connection string
+# Format: mysql://username:password@host:port/database
+DATABASE_URL=mysql://user:password@localhost:3306/sportsradarltd
+
+# ===========================================
+# AUTHENTICATION
+# ===========================================
+# Generate a secure random string (at least 32 characters)
+# You can use: openssl rand -base64 32
+JWT_SECRET=your-secure-random-string-here
+
+# ===========================================
+# CLOUDFLARE TURNSTILE (CAPTCHA)
+# ===========================================
+# Get from: https://dash.cloudflare.com/turnstile
+TURNSTILE_SECRET_KEY=your-turnstile-secret-key
+
+# ===========================================
+# UPS SHIPPING INTEGRATION
+# ===========================================
+# Get from: https://developer.ups.com/
+UPS_CLIENT_ID=your-ups-client-id
+UPS_CLIENT_SECRET=your-ups-client-secret
+UPS_ACCOUNT_NUMBER=your-ups-account-number
+
+# ===========================================
+# USPS SHIPPING INTEGRATION
+# ===========================================
+# Get from: https://developer.usps.com/
+USPS_CONSUMER_KEY=your-usps-consumer-key
+USPS_CONSUMER_SECRET=your-usps-consumer-secret
+
+# ===========================================
+# VEEQO ORDER MANAGEMENT
+# ===========================================
+# Get from: https://developer.veeqo.com/
+VEEQO_API_KEY=your-veeqo-api-key
+
+# ===========================================
+# SQUARE PAYMENT PROCESSING
+# ===========================================
+# Get from: https://developer.squareup.com/
+SQUARE_APPLICATION_ID=your-square-application-id
+SQUARE_ACCESS_TOKEN=your-square-access-token
+SQUARE_WEBHOOK_SIGNATURE_KEY=your-square-webhook-signature-key
+
+# ===========================================
+# SMTP EMAIL CONFIGURATION
+# ===========================================
+# Configure with your email provider
+SMTP_HOST=smtp.your-provider.com
+SMTP_PORT=587
+SMTP_USER=your-email@sportsradarltd.com
+SMTP_PASSWORD=your-email-password
+
+# ===========================================
+# OPTIONAL: GOOGLE ANALYTICS
+# ===========================================
+# Already configured in the frontend with GA4
+# Measurement ID: G-LCQDNRXBQF

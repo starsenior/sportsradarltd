@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 21,
+      "version": "5",
+      "when": 1767460276345,
+      "tag": "0021_nifty_vector",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "5",
+      "when": 1767501844088,
+      "tag": "0022_lethal_brother_voodoo",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "5",
+      "when": 1767537402979,
+      "tag": "0023_noisy_black_bird",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "5",
+      "when": 1767542475565,
+      "tag": "0024_chief_the_fury",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "5",
+      "when": 1767542488412,
+      "tag": "0025_numerous_lord_tyger",
+      "breakpoints": true
+    }
+  ]
+}

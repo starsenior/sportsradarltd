@@ -1,0 +1,607 @@
+{
+  "products": [
+    {
+      "id": "sr4000",
+      "name": "SR4000 RADAR GUN",
+      "category": "radar-guns",
+      "price": 319.99,
+      "inStock": true,
+      "featured": true,
+      "freeShipping": true,
+      "shortDescription": "Professional radar gun for coaches, players, and enthusiasts. Measures speeds from 10-256 MPH with point-and-shoot technology.",
+      "fullDescription": "The SR4000 Radar Gun is a precision training instrument for coaches, players and enthusiasts. Read accurate ball and swing speeds for various sports, including baseball, softball, tennis, bowling, and more. Features Hands Free Mode, Data Port connectivity, and Made in USA quality.",
+      "features": [
+        "Speed Range: 10-256 MPH (16-411 Km/H)",
+        "Resolution: 1 MPH",
+        "Range: 60' on balls, 250' on cars",
+        "3-digit LCD display",
+        "Trigger or Continuous modes",
+        "Data Port for external displays or optional PC Software",
+        "Tripod mount compatible",
+        "Battery life: 10+ hours continuous, 50 hours trigger mode",
+        "Operating temp: 14-131°F",
+        "Weight: 0.85 lbs",
+        "Made in USA"
+      ],
+      "specifications": {
+        "Speed Range": "10-256 MPH (16-411 Km/H)",
+        "Accuracy": "±3%",
+        "Resolution": "1 MPH or 1 Km/H",
+        "Display": "3-digit LCD",
+        "Range": "60' on balls, 250' on cars",
+        "Battery": "Two 9V batteries (Not included)",
+        "Battery Life": "10+ hours continuous, 50 hours trigger",
+        "Weight": "0.85 lbs",
+        "Operating Temp": "14-131°F (-10 to 55°C)",
+        "Warranty": "1 Year Limited",
+        "Power": "9V 350ma"
+      },
+      "images": [
+        "/products/sr4000/SR4000.png",
+        "/products/sr4000/SR4000Backwith56mph.png",
+        "/products/sr4000/SR4000RightSide.jpeg",
+        "/products/sr4000/SR4000Rightsideangled.jpeg",
+        "/products/sr4000/SR4000Right.jpeg",
+        "/products/sr4000/SR4000Angle.JPG"
+      ],
+      "shipping": {
+        "weight": 3,
+        "boxSize": "12\" x 10\" x 5\"",
+        "freeShipping": true,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "SR4000 Radar Gun - Professional Speed Measurement | Sports Radar Ltd",
+        "description": "SR4000 Professional Radar Gun measures 10-256 MPH for baseball, softball, tennis. Made in USA. Free shipping. $319.99",
+        "keywords": "SR4000, radar gun, baseball radar gun, professional speed gun, sports radar, made in usa"
+      }
+    },
+    {
+      "id": "sr5000",
+      "name": "SR5000 PRO RADAR GUN",
+      "category": "radar-guns",
+      "price": 434.99,
+      "inStock": true,
+      "featured": true,
+      "freeShipping": true,
+      "shortDescription": "Professional radar gun with exclusive Pitch & Plate Mode. Extended 150' range, ±1 MPH accuracy, and 12-hour battery life.",
+      "fullDescription": "The SR5000 Pro Radar Gun features exclusive Pitch and Plate Mode for dual velocity measurement. With extended 150-foot range on baseballs, superior ±1 MPH accuracy, and 12-hour battery life, it's the professional choice for serious training and scouting applications.",
+      "features": [
+        "Speed Range: 10-250 MPH",
+        "Exclusive Pitch & Plate Mode",
+        "Accuracy: ±1 MPH",
+        "Extended range: up to 150' on baseballs, 1,500' on vehicles",
+        "3-digit LCD display",
+        "Trigger or Continuous modes",
+        "Data Port for external displays or optional PC Software",
+        "Tripod mount compatible",
+        "Battery life: 12 hours continuous, 60 hours trigger mode",
+        "Operating temp: 14-131°F",
+        "Weight: 0.85 lbs",
+        "Made in USA"
+      ],
+      "specifications": {
+        "Speed Range": "10-250 MPH",
+        "Accuracy": "±1 MPH",
+        "Resolution": "1 MPH",
+        "Display": "3-digit LCD",
+        "Range": "150' on baseballs, 1500' on vehicles",
+        "Battery": "Two 9V batteries",
+        "Battery Life": "12 hours continuous, 60 hours trigger",
+        "Weight": "0.85 lbs",
+        "Operating Temp": "14-131°F (-10 to 55°C)",
+        "Warranty": "1 Year Limited",
+        "Power": "9V 350ma"
+      },
+      "images": [
+        "/products/sr5000/SR5000Field.jpeg",
+        "/products/sr5000/SR5000Fieldchainlink.jpeg",
+        "/products/sr5000/SR5000Backtilted.jpeg",
+        "/products/sr5000/SR5000LeftSide.jpeg",
+        "/products/sr5000/SR5000LeftSideAngled.jpeg",
+        "/products/sr5000/SR5000RightSide.jpeg",
+        "/products/sr5000/SR5000RightSideAngled.jpeg"
+      ],
+      "shipping": {
+        "weight": 3,
+        "boxSize": "12\" x 10\" x 5\"",
+        "freeShipping": true,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "SR5000 Pro Radar Gun - Pitch & Plate Mode | Sports Radar Ltd",
+        "description": "SR5000 Professional Radar Gun with Pitch & Plate Mode. 150' range, ±1 MPH accuracy. Made in USA. Free shipping. $434.99",
+        "keywords": "SR5000, pro radar gun, pitch and plate mode, professional radar gun, baseball scout radar"
+      }
+    },
+    {
+      "id": "sr5000-uls",
+      "name": "SR5000-ULS ULTRA LOW SPEED",
+      "category": "radar-guns",
+      "price": 509.99,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": true,
+      "shortDescription": "Ultra low speed radar gun for forklifts and slow vehicles. Measures 0.5-25 MPH with ±0.5 MPH accuracy.",
+      "fullDescription": "The SR5000-ULS (Ultra Low Speed) Radar Gun is specifically engineered for measuring extremely slow-moving vehicles including forklifts, construction equipment, golf carts, and AGVs. Measures speeds from 0.5 MPH to 25 MPH with superior ±0.5 MPH accuracy. Ideal for warehouse safety and industrial applications.",
+      "features": [
+        "Speed Range: 0.5-25 MPH",
+        "Ultra-low speed detection (walking pace)",
+        "Accuracy: ±0.5 MPH",
+        "Range: 60' typical on forklifts (100' max)",
+        "Trigger or Continuous modes",
+        "Data Port for external displays",
+        "Tripod/wall mount strongly recommended (sold separately)",
+        "Battery life: 12 hours continuous, 60 hours trigger",
+        "Operating temp: 14-131°F",
+        "Made in USA"
+      ],
+      "specifications": {
+        "Speed Range": "0.5-25 MPH",
+        "Accuracy": "±0.5 MPH",
+        "Resolution": "0.5 MPH",
+        "Display": "3-digit LCD",
+        "Range": "60' typical on forklifts",
+        "Battery": "Two 9V batteries (not included)",
+        "Battery Life": "12 hours continuous, 60 hours trigger",
+        "Weight": ".85 lbs",
+        "Operating Temp": "14-131°F",
+        "Warranty": "1 Year Limited"
+      },
+      "images": [
+        "/products/sr5000-uls/SR5000LeftSide.jpeg",
+        "/products/sr5000-uls/SR5000LeftSideAngled.jpeg",
+        "/products/sr5000-uls/SR5000RightSide.jpeg",
+        "/products/sr5000-uls/SR5000RightSideAngled.jpeg"
+      ],
+      "shipping": {
+        "weight": 3,
+        "boxSize": "12\" x 10\" x 5\"",
+        "freeShipping": true,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "SR5000-ULS Ultra Low Speed Radar Gun - Forklift Safety | Sports Radar Ltd",
+        "description": "SR5000-ULS Ultra Low Speed Radar Gun for forklifts, 0.5-25 MPH, ±0.5 MPH accuracy. Warehouse safety. Free shipping. $509.99",
+        "keywords": "ultra low speed radar, forklift speed gun, warehouse safety, industrial radar gun"
+      }
+    },
+    {
+      "id": "sr-pc-02",
+      "name": "SR-PC-02 SOFTWARE PACKAGE",
+      "category": "software",
+      "price": 330.98,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "Professional speed tracking software with real-time data capture, analysis, and export. Includes all cables and adapters.",
+      "fullDescription": "The SR-PC-02 Professional Speed Tracking Software Package unlocks full analytical potential with real-time data capture, comprehensive logging, trend analysis, and data export capabilities. Compatible with Windows 11, 10, 8, 7, XP, Vista. Includes software download, 25' cable, RJ45-DB9 dongle, and USB-Serial adapter. *Laptop and radar gun not included",
+      "features": [
+        "Real-time data capture and display",
+        "Comprehensive data logging with timestamps",
+        "Statistical analysis and trend tracking",
+        "Data export (CSV, Excel)",
+        "Compatible with SR4000 and SR5000",
+        "Windows 11, 10, 8, 7, XP, Vista",
+        "Includes 25' CAT5 cable",
+        "Includes RJ45-DB9 Dongle (Sports Radar exclusive)",
+        "Includes USB-Serial adapter"
+      ],
+      "specifications": {
+        "Compatibility": "SR4000, SR5000",
+        "Operating Systems": "Windows 11, 10, 8, 7, XP, Vista",
+        "Cable Length": "25 feet (CAT5)",
+        "Adapters": "RJ45-DB9, USB-Serial",
+        "Data Formats": "CSV, Excel export",
+        "Storage": "Unlimited (storage-dependent)"
+      },
+      "images": [
+        "/products/sr-pc-02/Gun,cable,dongle,withlaptoppicture.jpeg",
+        "/products/sr-pc-02/USBtoserialAdapter.jpeg"
+      ],
+      "shipping": {
+        "weight": 3,
+        "boxSize": "8\" x 8\" x 5\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "SR-PC-02 Professional Speed Tracking Software | Sports Radar Ltd",
+        "description": "SR-PC-02 Speed tracking software with data capture, analysis, export. Includes cables and adapters. $330.98",
+        "keywords": "speed tracking software, radar gun software, data logging, sports analytics"
+      }
+    },
+    {
+      "id": "wa-9vdc",
+      "name": "WA-9VDC POWER ADAPTER",
+      "category": "accessories",
+      "subcategory": "power",
+      "price": 19.99,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "9V power adapter for SR4000, SR5000, and DL431R display. Eliminates battery replacement during extended use.",
+      "fullDescription": "Professional AC power adapter for Sports Radar SR4000, SR5000, and DL431R display. 9VDC, 800mA output with 2.1mm center negative connector. North American plug for dry location use.",
+      "features": [
+        "Input: 120VAC 60Hz 95mA",
+        "Output: 9VDC, 800mA",
+        "Connector: 2.1mm center negative",
+        "North American plug",
+        "Compatible: SR4000, SR5000, DL431R"
+      ],
+      "specifications": {
+        "Input": "120VAC 60Hz 95mA",
+        "Output": "9VDC, 800mA",
+        "Connector": "2.1mm center negative",
+        "Plug Type": "North American",
+        "Compatibility": "SR4000, SR5000, DL431R"
+      },
+      "images": [
+        "/accessories/wa-9vdc/9V-800maPoweradapter.jpg"
+      ],
+      "shipping": {
+        "weight": 1,
+        "boxSize": "6\" x 6\" x 6\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "WA-9VDC Power Adapter - 9V for Radar Guns | Sports Radar Ltd",
+        "description": "9V power adapter for SR4000, SR5000, DL431R. Eliminates battery replacement. $19.99",
+        "keywords": "9v power adapter, radar gun power supply, ac adapter"
+      }
+    },
+    {
+      "id": "wa-12vdc",
+      "name": "WA-12VDC POWER ADAPTER",
+      "category": "accessories",
+      "subcategory": "power",
+      "price": 29.99,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "12V power adapter for DL834 large display. Heavy-duty 1.5A output for bright LED operation.",
+      "fullDescription": "Heavy-duty 12VDC power adapter for DL834 large 8-inch LED display. 1.5 amp output, center negative, 5.5mm × 5.0mm barrel connector with 2.1mm center post.",
+      "features": [
+        "Input: 120VAC 60Hz",
+        "Output: 12VDC, 1.5 amp",
+        "Connector: 5.5mm × 5.0mm barrel, center negative",
+        "North American plug",
+        "Compatible: DL834 display"
+      ],
+      "specifications": {
+        "Input": "120VAC 60Hz",
+        "Output": "12VDC, 1.5 amp",
+        "Connector": "5.5mm × 5.0mm barrel, center negative",
+        "Plug Type": "North American",
+        "Compatibility": "DL834 display"
+      },
+      "images": [
+        "/accessories/wa-12vdc/12Vadapter.jpg"
+      ],
+      "shipping": {
+        "weight": 1,
+        "boxSize": "6\" x 6\" x 6\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "WA-12VDC Power Adapter - 12V for LED Display | Sports Radar Ltd",
+        "description": "12V power adapter for DL834 large LED display. Heavy-duty 1.5A output. $29.99",
+        "keywords": "12v power adapter, led display power supply, heavy duty adapter"
+      }
+    },
+    {
+      "id": "aa-12vdc",
+      "name": "AA-12VDC VEHICLE ADAPTER",
+      "category": "accessories",
+      "subcategory": "power",
+      "price": 14.50,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "12V vehicle adapter for mobile operation. Connects to standard automotive accessory outlet.",
+      "fullDescription": "12VDC vehicle adapter for all Sports Radar guns and displays with external power jacks. Connects to standard automotive accessory outlet for mobile operation.",
+      "features": [
+        "12VDC vehicle power",
+        "Standard automotive outlet",
+        "Compatible: All Sports Radar guns and displays"
+      ],
+      "specifications": {
+        "Output": "12VDC",
+        "Connector": "Standard automotive outlet",
+        "Compatibility": "All Sports Radar guns and displays"
+      },
+      "images": [
+        "/accessories/aa-12vdc/AA-12VDCadapter.jpg"
+      ],
+      "shipping": {
+        "weight": 1,
+        "boxSize": "6\" x 6\" x 6\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "AA-12VDC Vehicle Adapter - Mobile Power | Sports Radar Ltd",
+        "description": "12V vehicle adapter for mobile radar gun operation. Standard automotive outlet. $14.50",
+        "keywords": "vehicle adapter, car adapter, mobile power, automotive adapter"
+      }
+    },
+    {
+      "id": "swivel-mount",
+      "name": "UNIVERSAL SWIVEL MOUNT",
+      "category": "accessories",
+      "subcategory": "mounting",
+      "price": 20.99,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "Durable swivel-mounting bracket for fixed installations. Compatible with all Sports Radar guns and displays.",
+      "fullDescription": "Sports Radar Swivel-Mounting Bracket provides sturdy mounting and alignment for all Sports Radar guns and displays. Durable swivel design allows precise positioning for optimal measurement angles.",
+      "features": [
+        "Universal compatibility",
+        "Swivel adjustment for precise aiming",
+        "Durable construction",
+        "Fixed location mounting"
+      ],
+      "specifications": {
+        "Compatibility": "All Sports Radar guns and displays",
+        "Mount Type": "Swivel",
+        "Installation": "Fixed location"
+      },
+      "images": [
+        "/accessories/swivel-mount/UniversalWallMount.jpg",
+        "/accessories/swivel-mount/UniversalWallnount2.jpg"
+      ],
+      "shipping": {
+        "weight": 1,
+        "boxSize": "6\" x 6\" x 6\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "Universal Swivel Mount - Fixed Installation | Sports Radar Ltd",
+        "description": "Universal swivel mounting bracket for radar guns and displays. Precise positioning. $20.99",
+        "keywords": "swivel mount, wall mount, radar gun mount, fixed installation"
+      }
+    },
+    {
+      "id": "cable-25",
+      "name": "CAT5 CABLE (25 FEET)",
+      "category": "accessories",
+      "subcategory": "cables",
+      "price": 16.49,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "25-foot CAT5 communication cable for connecting radar guns to displays or PC software.",
+      "fullDescription": "Professional 25-foot CAT5 network patch cable with RJ45 connectors. Connects Sports Radar guns to external LED displays or PC software. Use with coupler to extend distance between radar gun and display.",
+      "features": [
+        "Length: 25 feet",
+        "CAT5 network cable",
+        "RJ45 connectors",
+        "RS232 protocol",
+        "Compatible: All Sports Radar products"
+      ],
+      "specifications": {
+        "Length": "25 feet",
+        "Cable Type": "CAT5 network cable",
+        "Connectors": "RJ45",
+        "Protocol": "RS232",
+        "Compatibility": "All Sports Radar products"
+      },
+      "images": [
+        "/accessories/cable-25/CAT5E-25ft.jpg",
+        "/accessories/cable-25/CAT5ends.jpg"
+      ],
+      "shipping": {
+        "weight": 2,
+        "boxSize": "6\" x 6\" x 6\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "CAT5 Cable 25 Feet - Radar Gun to Display | Sports Radar Ltd",
+        "description": "25-foot CAT5 cable connects radar guns to displays or PC software. RJ45 connectors. $16.49",
+        "keywords": "cat5 cable, network cable, radar gun cable, display cable"
+      }
+    },
+    {
+      "id": "cable-50",
+      "name": "CAT5 CABLE (50 FEET)",
+      "category": "accessories",
+      "subcategory": "cables",
+      "price": 27.49,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "50-foot CAT5 communication cable for extended range installations and large venues.",
+      "fullDescription": "Extended 50-foot CAT5 network patch cable with RJ45 connectors. Ideal for large training facilities, stadium installations, or carnival setups requiring greater distance. Use with coupler to extend distance between radar gun and display.",
+      "features": [
+        "Length: 50 feet",
+        "CAT5 network cable",
+        "RJ45 connectors",
+        "RS232 protocol",
+        "Compatible: All Sports Radar products"
+      ],
+      "specifications": {
+        "Length": "50 feet",
+        "Cable Type": "CAT5 network cable",
+        "Connectors": "RJ45",
+        "Protocol": "RS232",
+        "Compatibility": "All Sports Radar products"
+      },
+      "images": [
+        "/accessories/cable-50/CAT5E-25ft.jpg",
+        "/accessories/cable-50/CAT5ends.jpg"
+      ],
+      "shipping": {
+        "weight": 4,
+        "boxSize": "6\" x 6\" x 6\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "CAT5 Cable 50 Feet - Extended Range | Sports Radar Ltd",
+        "description": "50-foot CAT5 cable for large venues and extended installations. RJ45 connectors. $27.49",
+        "keywords": "cat5 cable 50 feet, extended cable, long cable, stadium cable"
+      }
+    },
+    {
+      "id": "coupler",
+      "name": "RJ45/CAT5 COUPLER",
+      "category": "accessories",
+      "subcategory": "cables",
+      "price": 7.90,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "Cable coupler for connecting two cables together to extend system range.",
+      "fullDescription": "RJ45/CAT5 cable coupler connects two communication cables together for extended range. Female-to-female design maintains signal integrity for large venue installations.",
+      "features": [
+        "RJ45 female-to-female",
+        "Extends cable range",
+        "Maintains signal integrity",
+        "Gold-plated contacts"
+      ],
+      "specifications": {
+        "Type": "RJ45 female-to-female",
+        "Contacts": "Gold-plated",
+        "Purpose": "Cable extension"
+      },
+      "images": [
+        "/accessories/coupler/Coupler.jpg"
+      ],
+      "shipping": {
+        "weight": 1,
+        "boxSize": "6\" x 6\" x 6\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "RJ45/CAT5 Coupler - Cable Extension | Sports Radar Ltd",
+        "description": "RJ45/CAT5 cable coupler extends system range. Gold-plated contacts. $7.90",
+        "keywords": "rj45 coupler, cat5 coupler, cable extender, cable connector"
+      }
+    },
+    {
+      "id": "splitter",
+      "name": "RJ45/CAT5 SPLITTER",
+      "category": "accessories",
+      "subcategory": "cables",
+      "price": 15.88,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "Signal splitter for running two displays or display + PC software from one radar gun.",
+      "fullDescription": "RJ45/CAT5 signal splitter enables simultaneous connection of two displays or one display plus PC software from a single radar gun Data Port. One input, two outputs.",
+      "features": [
+        "One input, two outputs",
+        "Simultaneous transmission",
+        "Run dual displays",
+        "Run display + PC software",
+        "Maintains RS232 integrity"
+      ],
+      "specifications": {
+        "Configuration": "One input, two outputs",
+        "Protocol": "RS232",
+        "Purpose": "Dual display / Display + PC"
+      },
+      "images": [
+        "/accessories/splitter/Splitter.jpg"
+      ],
+      "shipping": {
+        "weight": 1,
+        "boxSize": "6\" x 6\" x 6\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "RJ45/CAT5 Splitter - Dual Display | Sports Radar Ltd",
+        "description": "RJ45/CAT5 signal splitter for dual displays or display + PC software. $15.88",
+        "keywords": "rj45 splitter, cat5 splitter, signal splitter, dual display"
+      }
+    },
+    {
+      "id": "carry-case",
+      "name": "RADAR GUN HARD CASE",
+      "category": "accessories",
+      "subcategory": "cases",
+      "price": 53.99,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "Hard plastic carry case with die-cut foam for SR4000/SR5000 and power adapter.",
+      "fullDescription": "Professional hard plastic carrying case with custom die-cut foam protects SR4000 or SR5000 radar gun and 9VDC power adapter during transport and storage. Rugged, impact-resistant construction.",
+      "features": [
+        "Hard plastic construction",
+        "Custom die-cut foam",
+        "Fits SR4000 or SR5000",
+        "Fits 9VDC power adapter",
+        "Secure latches",
+        "Comfortable handle"
+      ],
+      "specifications": {
+        "Material": "Hard plastic",
+        "Foam": "Custom die-cut",
+        "Compatibility": "SR4000, SR5000, 9VDC adapter",
+        "Features": "Secure latches, comfortable handle"
+      },
+      "images": [
+        "/accessories/carry-case/CarryCase.jpg"
+      ],
+      "shipping": {
+        "weight": 5,
+        "boxSize": "18\" x 16\" x 7\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "Radar Gun Hard Case - Protective Carry Case | Sports Radar Ltd",
+        "description": "Hard plastic carry case with custom foam for SR4000/SR5000 radar guns. $53.99",
+        "keywords": "radar gun case, hard case, carry case, protective case"
+      }
+    },
+    {
+      "id": "carry-case-2",
+      "name": "COMPLETE SYSTEM HARD CASE",
+      "category": "accessories",
+      "subcategory": "cases",
+      "price": 125.99,
+      "inStock": true,
+      "featured": false,
+      "freeShipping": false,
+      "shortDescription": "Premium hard case with four-layer foam for complete system: radar gun, display, cables, and accessories.",
+      "fullDescription": "Premium hard plastic carrying case with custom four-layer die-cut foam inserts stores complete speed measurement systems including radar gun, DL431R display, power adapter, cable, and accessories. Professional organization and protection. Equipment not included.",
+      "features": [
+        "Heavy-duty hard plastic",
+        "Four-layer custom foam",
+        "Fits radar gun + DL431R",
+        "Fits cables and adapters",
+        "Reinforced latches",
+        "Heavy-duty handle",
+        "Equipment not included"
+      ],
+      "specifications": {
+        "Material": "Heavy-duty hard plastic",
+        "Foam": "Four-layer custom die-cut",
+        "Compatibility": "Radar gun, DL431R, cables, adapters",
+        "Features": "Reinforced latches, heavy-duty handle"
+      },
+      "images": [
+        "/accessories/carry-case-2/Productsincarrycase.jpeg"
+      ],
+      "shipping": {
+        "weight": 5,
+        "boxSize": "18\" x 16\" x 7\"",
+        "freeShipping": false,
+        "handlingDays": 2
+      },
+      "seo": {
+        "title": "Complete System Hard Case - Premium Protection | Sports Radar Ltd",
+        "description": "Premium hard case with four-layer foam for complete radar gun system. $125.99",
+        "keywords": "system case, hard case, premium case, complete system case"
+      }
+    }
+  ]
+}
